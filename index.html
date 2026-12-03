@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadoras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Calculadoras</h1>
+    <p>IMC, Taxa Metabólica Basal e Salário Líquido</p>
+  </header>
+
+  <main>
+    <!-- IMC -->
+    <section class="card">
+      <h2>Calculadora de IMC</h2>
+      <label>Peso (kg)
+        <input type="number" id="imc-peso" step="0.1" min="0" placeholder="Ex: 70">
+      </label>
+      <label>Altura (m)
+        <input type="number" id="imc-altura" step="0.01" min="0" placeholder="Ex: 1.75">
+      </label>
+      <button onclick="calcularIMC()">Calcular</button>
+      <p class="resultado" id="imc-resultado"></p>
+    </section>
+
+    <!-- TMB -->
+    <section class="card">
+      <h2>Taxa Metabólica Basal</h2>
+      <label>Sexo
+        <select id="tmb-sexo">
+          <option value="m">Masculino</option>
+          <option value="f">Feminino</option>
+        </select>
+      </label>
+      <label>Peso (kg)
+        <input type="number" id="tmb-peso" step="0.1" min="0" placeholder="Ex: 70">
+      </label>
+      <label>Altura (cm)
+        <input type="number" id="tmb-altura" min="0" placeholder="Ex: 175">
+      </label>
+      <label>Idade (anos)
+        <input type="number" id="tmb-idade" min="0" placeholder="Ex: 25">
+      </label>
+      <button onclick="calcularTMB()">Calcular</button>
+      <p class="resultado" id="tmb-resultado"></p>
+    </section>
+
+    <!-- Salário líquido -->
+    <section class="card">
+      <h2>Salário Líquido</h2>
+      <label>Salário bruto (R$)
+        <input type="number" id="sal-bruto" step="0.01" min="0" placeholder="Ex: 5000">
+      </label>
+      <label>Nº de dependentes
+        <input type="number" id="sal-dep" min="0" value="0">
+      </label>
+      <button onclick="calcularSalario()">Calcular</button>
+      <div class="resultado" id="sal-resultado"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
